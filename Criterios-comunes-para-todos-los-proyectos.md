@@ -14,6 +14,7 @@
         * Despliegue de Apliaciones Web.
         * Diseño de Interfaces. 
         * [Análisis de Usabilidad](https://github.com/mcondet/Proyectos-DAW-2019-2020/wiki/An%C3%A1lisis-de-Usabilidad). 
+        * [Análisis de Accesibilidad](https://github.com/mcondet/Proyectos-DAW-2019-2020/wiki/An%C3%A1lisis-de-Usabilidad). 
         * Enlace a la aplicación si se encuentra alojada en algún servidor.
     * Directorio conteniendo la siguiente documentación:
         * Mapa de la Aplicación.
