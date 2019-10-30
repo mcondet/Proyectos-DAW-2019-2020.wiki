@@ -1,3 +1,4 @@
 ![Logo Alixar](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjAQDX3UXIpO8OAOGAYzwoduz-Y_U6w_7INKzP4sIMEOWGmYqUmw&s)
 
-Bienvenidos a la wiki de Proyectos-DAW-2019-2020
+<center>Bienvenidos a la wiki de Proyectos-DAW-2019-2020</center>
+
