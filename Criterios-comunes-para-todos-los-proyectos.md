@@ -1,5 +1,5 @@
 * Es obligatorio subir la documentación del proyecto a **GitHub**
-* En le fichero README.md se incluirá una breve descripción de la utilidad: nombre de la aplicación, 
+* En le fichero README.md se incluirá una breve descripción de la utilidad: nombre de la aplicación. Este fichero se edita utilizando markdown, [aquí](https://www.markdowntutorial.com/es/) tienes un tutorial 
 * Dentro del repositorio del proyecto se debe incluir:
     * Wiki en la que se recojan los detalles del proyecto, conteniendo las siguentes páginas donde se explique los requisitos utilizados en:
         * Requerimientos que ha de cumplir la aplicación (alcance y necesidades).
